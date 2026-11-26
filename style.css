@@ -1,0 +1,111 @@
+* {
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+}
+
+body {
+background-color: #f1f5f9;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+padding: 20px;
+}
+
+.cartao-formulario {
+background-color: #ffffff;
+border-radius: 8px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+max-width: 460px;
+width: 100%;
+padding: 20px;
+}
+
+h2 {
+font-size: 1.5rem;
+margin-bottom: 3px;
+}
+
+.instrucao {
+font-size: 1rem;
+margin-bottom: 5px;
+}
+
+label {
+display: block;
+font-size: 0.82rem;
+font-weight: bold;
+color: #334155;
+margin-bottom: 3px;
+}
+
+input {
+width: 100%;
+padding: 10px;
+border: 1px solid #cbd5e1;
+border-radius: 6px;
+font-size: 0.9rem;
+margin-bottom: 9px;
+outline: none;
+}
+
+input[readonly] {
+background-color: #f8fafc;
+color: #475569;
+cursor: not-allowed;
+}
+
+.linha-busca {
+display: flex;
+gap: 8px;
+margin-bottom: 3px;
+}
+
+#campo-nome {
+flex: 1;
+min-width: 0;
+}
+
+#botao-buscar {
+padding: 10px 20px;
+background-color: #2563eb;
+color: #fff;
+border: none;
+border-radius: 6px;
+font-weight: bold;
+cursor: pointer;
+}
+
+#botao-buscar:hover {
+background-color: #1d4ed8;
+}
+
+.mensagem {
+display: block;
+font-size: 0.8rem;
+margin-bottom: 8px;
+}
+
+.mensagem.erro {
+color: #dc2626;
+font-weight: bold;
+}
+
+.mensagem.carregando {
+color: #2563eb;
+}
+
+.imagem-personagem {
+display: flex;
+justify-content: center;
+margin-top: 10px;
+}
+
+.imagem-personagem img {
+max-width: 220px;
+width: 100%;
+height: auto;
+object-fit: contain;
+}
